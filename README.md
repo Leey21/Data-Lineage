@@ -3,7 +3,9 @@
 # Tracing the Roots
 ### A Multi-Agent Framework for Uncovering Data Lineage in Post-Training LLMs
 
-**Accepted by ACL 2026 Main Conference**
+**Accepted by ACL 2026 Main Conference🚀**
+
+**News: Accepted as Oral🎉**
 
 📄 [arXiv Paper](https://arxiv.org/abs/2604.10480)
 
